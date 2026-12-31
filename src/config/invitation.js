@@ -16,7 +16,7 @@ export default {
   // Set confirmed: true once the spellings are verified.
   littleStars: { confirmed: false, names: 'Mehrab, Gurvik & Gurnadar' },
   studio: { name: 'NATIONAL VIDEO', sub: 'Wedding Studio', handle: '@national_video_aps', url: 'https://www.instagram.com/national_video_aps/' },
-  music: '', // e.g. 'assets/audio/music.mp3' (file goes in public/assets/audio)
+  music: 'assets/audio/music.mp3',
   images: { monogram: 'assets/images/monogram.png', couple: 'assets/images/couple-illustration.webp' },
   seo: {
     title: 'Sukhnoor & Sharan | Shagun Ceremony | 31 January 2027',
